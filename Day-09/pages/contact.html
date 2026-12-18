@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <meta description content="Personal CV website of Victoria Oseigbovo.">
+    <meta name="author" content="Victoria Oseigbovo">
+    <link rel="icon" type="image/png" href="../images/logo1.png">
+</head>
+<body>
+    <header>
+        <h1>Victoria Oseigbovo</h1>
+        <p>Aministrative support| Account Manager| Customer Experience| Aspiring Software Developer</p>
+        <nav>
+            <a href="/Day-09/index.html">Home</a><br>
+            <a href="/Day-09/pages/contact.html">Contact</a><br>
+            <a href="/Day-09/pages/education.html">Education</a>           
+    </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Contact Information</h2>
+            <p><strong>Location:</strong>Lagos, Nigeria</p>
+            <p><strong>Phone:</strong> +234 803 123 4567</p>
+            <a href="mailto:victoria.oseigbovo@gmail.com"><strong>Email:</strong> victoria.oseigbovo@example.com</a>
+        </section>
+        <section>
+            <h2>Connect with me</h2>
+            <a href="https://github.com/riabelle" target="_blank">GitHub</a><br>
+        </section>
+        <section>
+        <h3>Contact Form</h3>
+        <fieldset>
+            <legend>Personal Information</legend>
+        <form action="submit_form.php" method="post">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="tel" id="tel">Phone Number:</label><br>
+            <input type="tel" id="tel" name="tel" required><br><br>
+            </fieldset>
+            <fieldset>
+                <legend>Contact Details</legend>
+            <label for="reason">Reason for Contact:</label><br>
+            <select id="reason" name="reason" required>
+                <option value="">Select a reason</option>
+                <option value="inquiry">General Inquiry</option>
+                <option value="support">Professional COllaboration</option>
+                <option value="job">Job Opportunity</option>
+                <option value="internship">Internship Opportunity</option>
+                <option value="other">Other</option>
+            </select><br><br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" required maxlength="200"></textarea><br><br>
+            <input type="submit" value="Submit">
+            </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Victoria Oseigbovo. All rights reserved.</p>
+    </footer>
+</body>
+</html>
